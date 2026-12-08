@@ -5,3 +5,13 @@ nltk
 tensorflow
 tensorboard
 ipykernel
+langchain
+langchain-text-splitters
+unstructured
+langchain-unstructured
+langchain_ollama
+sentence-transformers
+langchain_huggingface
+langchain-core
+faiss-cpu
+langchain-chroma
