@@ -8,8 +8,11 @@ step2: git commit -m "msg"
 step3: git push origin branchName
 
 # python 
-step1: source ../.venv/bin/activate
-step2: python3 -m pip install -r requirements.txt (-m makes sure to install in active interpreter)
+step1: (create virtual env) python3.12 -m venv .venv
+step1: source .venv/bin/activate
+step2: python3.12 -m pip install -r requirements.txt (-m makes sure to install in active interpreter)
 
 # streamlit
 command: streamlit run app.py
+
+ollama run gemma4:e2b
