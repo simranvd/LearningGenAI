@@ -14,5 +14,3 @@ step2: python3.12 -m pip install -r requirements.txt (-m makes sure to install i
 
 # streamlit
 command: streamlit run app.py
-
-ollama run gemma4:e2b
