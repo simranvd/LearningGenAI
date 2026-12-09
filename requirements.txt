@@ -15,3 +15,4 @@ langchain_huggingface
 langchain-core
 faiss-cpu
 langchain-chroma
+langchain-groq
